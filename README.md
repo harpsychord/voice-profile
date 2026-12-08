@@ -13,7 +13,7 @@ harness integration here. Inject it wherever you run your inference.
 | --- | --- |
 | [`voice-profile.md`](voice-profile.md) | The register, version 2.5.0. This is the whole rule set. |
 | [`catches.md`](catches.md) | Regression evidence: real failures, dated and quoted. Not a rule. |
-| [`LICENSE`](LICENSE) | GNU GPL v3 |
+| [`LICENSE`](LICENSE) | Creative Commons Attribution-ShareAlike 4.0 International |
 
 ## Using it
 
